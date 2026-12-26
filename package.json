@@ -35,7 +35,7 @@
     "ts-node": "10.9.2",
     "typescript": "6.0.3",
     "webpack": "5.106.2",
-    "webpack-cli": "7.0.2"
+    "webpack-cli": "8.0.0"
   },
   "dependencies": {
     "create-error": "0.3.1",
